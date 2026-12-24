@@ -94,7 +94,7 @@
     "jest-extended": "git+https://github.com/leon-ai/jest-extended.git",
     "json": "^9.0.6",
     "nodemon": "^1.18.9",
-    "semver": "^5.6.0",
+    "semver": "^5.7.3",
     "shx": "^0.2.2"
   }
 }
